@@ -7,5 +7,5 @@ class Solution {
             }
             nums[0]=temp;
         }
-    }
+      }
 }
